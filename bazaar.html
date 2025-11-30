@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visit Zakho - Bazaar & Shopping</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">Visit <span>Zakho</span></a>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tourist-sites.html">Tourist Sites</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="bazaar.html" class="active">Bazaar</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Bazaars & Shopping</h1>
+        <p class="text-muted">Walk through the heart of Zakho with spices, gold shops, clothes, and sweets.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="grid three-col cards-grid">
+            <article class="card bazaar-card">
+                <div class="bazaar-image-wrapper">
+                    <img src="images/Old Bazaar.jpeg" alt="Bazaar street in Zakho" class="bazaar-image">
+                </div>
+                <div class="card-content">
+                    <h3>Old Bazaar</h3>
+                    <p class="text-muted">The classic bazaar with small shops and narrow streets full of life.</p>
+                    <p class="small-text">Look for clothes, shoes, spices, and household items.</p>
+                </div>
+            </article>
+
+            <article class="card bazaar-card">
+                <div class="bazaar-image-wrapper">
+                    <img src="images/Gold Street.jpeg" alt="Gold shops in market" class="bazaar-image">
+                </div>
+                <div class="card-content">
+                    <h3>Gold Street</h3>
+                    <p class="text-muted">Shops displaying gold jewelry and wedding sets.</p>
+                    <p class="small-text">Very popular area before weddings and celebrations.</p>
+                </div>
+            </article>
+
+            <article class="card bazaar-card">
+                <div class="bazaar-image-wrapper">
+                    <img src="images/Sweet Shops.jpeg" alt="Middle Eastern sweets" class="bazaar-image">
+                </div>
+                <div class="card-content">
+                    <h3>Sweet Shops</h3>
+                    <p class="text-muted">Baklava, kadaif, and other sweets that make perfect gifts.</p>
+                    <p class="small-text">Ask which sweets travel well if you have a long trip.</p>
+                </div>
+            </article>
+
+            <article class="card bazaar-card">
+                <div class="bazaar-image-wrapper">
+                    <img src="images/Traditional Clothes.jpeg" alt="Colorful clothes in bazaar" class="bazaar-image">
+                </div>
+                <div class="card-content">
+                    <h3>Traditional Clothes</h3>
+                    <p class="text-muted">Shops selling Kurdish clothes and scarves in many colors.</p>
+                    <p class="small-text">Nice souvenirs and photo ideas.</p>
+                </div>
+            </article>
+
+            <article class="card bazaar-card">
+                <div class="bazaar-image-wrapper">
+                    <img src="images/Spice Stalls.jpeg" alt="Spices in market" class="bazaar-image">
+                </div>
+                <div class="card-content">
+                    <h3>Spice Stalls</h3>
+                    <p class="text-muted">Colorful spices, tea, and nuts that fill the air with strong smells.</p>
+                    <p class="small-text">You can usually taste before buying.</p>
+                </div>
+            </article>
+
+            <article class="card bazaar-card">
+                <div class="bazaar-image-wrapper">
+                    <img src="images/Modern Shopping Areas.jpeg" alt="Modern shopping area" class="bazaar-image">
+                </div>
+                <div class="card-content">
+                    <h3>Modern Shopping Areas</h3>
+                    <p class="text-muted">Newer shops and small malls with international brands.</p>
+                    <p class="small-text">Good place to buy electronics and everyday items.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Bargaining Practice</h2>
+            <p class="text-muted">Use this small tool to practice your discount in the bazaar.</p>
+        </div>
+        <form class="contact-form" id="bargainForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="bargain-price">Original Price (IQD)</label>
+                    <input id="bargain-price" type="number" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label for="bargain-discount">Discount (%)</label>
+                    <input id="bargain-discount" type="number" min="0" max="100" value="10" required>
+                </div>
+            </div>
+            <button type="submit" class="btn primary-btn full-width">Calculate New Price</button>
+            <p class="form-success" id="bargainResult"></p>
+        </form>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div>
+            <a href="index.html" class="logo footer-logo">Visit <span>Zakho</span></a>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tourist-sites.html">Tourist Sites</a>
+            <a href="hotels.html">Hotels</a>
+            <a href="restaurants.html">Restaurants</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 Visit Zakho</span>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

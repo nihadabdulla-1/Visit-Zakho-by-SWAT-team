@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visit Zakho - Restaurants</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">Visit <span>Zakho</span></a>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tourist-sites.html">Tourist Sites</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="restaurants.html" class="active">Restaurants</a></li>
+                <li><a href="bazaar.html">Bazaar</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Restaurants & Cafés</h1>
+        <p class="text-muted">Taste Kurdish food, grilled kebab, fresh bread, and sweet desserts.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="filter-row">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="traditional">Traditional</button>
+            <button class="filter-btn" data-filter="modern">Modern</button>
+            <button class="filter-btn" data-filter="cafe">Cafés</button>
+        </div>
+
+        <div class="grid three-col cards-grid">
+            <article class="card restaurant-card" data-category="traditional">
+                <div class="restaurant-image-wrapper">
+                    <img src="images/Kebab House.jpeg" alt="Traditional kebab plate" class="restaurant-image">
+                </div>
+                <div class="card-content">
+                    <h3>Kebab House</h3>
+                    <p class="text-muted">Famous for fresh grilled kebab served with bread, salad, and ayran.</p>
+                    <p class="small-text">Good choice for lunch or dinner.</p>
+                </div>
+            </article>
+
+            <article class="card restaurant-card" data-category="traditional">
+                <div class="restaurant-image-wrapper">
+                    <img src="images/Family Kitchen.jpeg" alt="Dolma and rice" class="restaurant-image">
+                </div>
+                <div class="card-content">
+                    <h3>Family Kitchen</h3>
+                    <p class="text-muted">Home-style dishes like dolma, biryani, and soups that taste like local cooking.</p>
+                    <p class="small-text">Often busy on Fridays.</p>
+                </div>
+            </article>
+
+            <article class="card restaurant-card" data-category="modern cafe">
+                <div class="restaurant-image-wrapper">
+                    <img src="images/River Café.jpg" alt="Modern café interior" class="restaurant-image">
+                </div>
+                <div class="card-content">
+                    <h3>River Café</h3>
+                    <p class="text-muted">Modern café with coffee, desserts, and a view over the river.</p>
+                    <p class="small-text">Nice spot for photos and meeting friends.</p>
+                </div>
+            </article>
+
+            <article class="card restaurant-card" data-category="modern">
+                <div class="restaurant-image-wrapper">
+                    <img src="images/City Grill & Pizza.jpeg" alt="Pizza and fries" class="restaurant-image">
+                </div>
+                <div class="card-content">
+                    <h3>City Grill & Pizza</h3>
+                    <p class="text-muted">Mix of Western style food like burgers and pizza with local touches.</p>
+                    <p class="small-text">Children usually love this place.</p>
+                </div>
+            </article>
+
+            <article class="card restaurant-card" data-category="cafe">
+                <div class="restaurant-image-wrapper">
+                    <img src="images/Old Tea House.jpeg" alt="Traditional tea house" class="restaurant-image">
+                </div>
+                <div class="card-content">
+                    <h3>Old Tea House</h3>
+                    <p class="text-muted">Traditional teahouse where locals gather to chat and play cards.</p>
+                    <p class="small-text">Great for experiencing local life.</p>
+                </div>
+            </article>
+
+            <article class="card restaurant-card" data-category="cafe modern">
+                <div class="restaurant-image-wrapper">
+                    <img src="images/Sweet Corner.jpg" alt="Desserts and coffee" class="restaurant-image">
+                </div>
+                <div class="card-content">
+                    <h3>Sweet Corner</h3>
+                    <p class="text-muted">Café with cakes, ice cream, and modern drinks like milkshakes and lattes.</p>
+                    <p class="small-text">Nice stop after walking in the bazaar.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Create A Simple Food Plan</h2>
+            <p class="text-muted">Choose how many meals you want to have in Zakho.</p>
+        </div>
+        <form class="contact-form" id="foodPlanForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="food-days">Days in Zakho</label>
+                    <input id="food-days" type="number" min="1" value="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="food-meals">Meals per day</label>
+                    <input id="food-meals" type="number" min="1" value="3" required>
+                </div>
+            </div>
+            <button type="submit" class="btn primary-btn full-width">Calculate Meals</button>
+            <p class="form-success" id="foodPlanResult"></p>
+        </form>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div>
+            <a href="index.html" class="logo footer-logo">Visit <span>Zakho</span></a>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tourist-sites.html">Tourist Sites</a>
+            <a href="hotels.html">Hotels</a>
+            <a href="bazaar.html">Bazaar</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 Visit Zakho</span>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

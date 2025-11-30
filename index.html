@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visit Zakho - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">Visit <span>Zakho</span></a>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="tourist-sites.html">Tourist Sites</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="bazaar.html">Bazaar</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+        <div>
+            <h1>Discover Zakho</h1>
+            <p>Ancient bridges, peaceful rivers, lively bazaars, and friendly people. Plan your visit and explore this beautiful Kurdish city.</p>
+            <div class="hero-buttons">
+                <a href="tourist-sites.html" class="btn primary-btn">Start Exploring</a>
+                <a href="#quick-links" class="btn secondary-btn">Quick Links</a>
+            </div>
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Gateway city in Duhok Governorate, Kurdistan Region of Iraq
+            </div>
+        </div>
+        <div class="hero-card">
+            <h2>Plan A Short Trip</h2>
+            <ul class="hero-list">
+                <li><span>Morning</span><p>Walk by the Khabur River and visit Delal Bridge.</p></li>
+                <li><span>Afternoon</span><p>Enjoy Kurdish food in local restaurants.</p></li>
+                <li><span>Evening</span><p>Shop and drink tea in the old bazaar.</p></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="quick-links">
+    <div class="container">
+        <div class="section-header">
+            <h2>Main Sections</h2>
+            <p>Choose what you want to discover in Zakho.</p>
+        </div>
+        <div class="grid four-col">
+            <a href="tourist-sites.html" class="card link-card">
+                <h3>Tourist Sites</h3>
+                <p>Famous bridges, rivers, parks, and viewpoints.</p>
+                <span class="card-link">Open page →</span>
+            </a>
+            <a href="hotels.html" class="card link-card">
+                <h3>Hotels</h3>
+                <p>Comfortable places to stay for every budget.</p>
+                <span class="card-link">Open page →</span>
+            </a>
+            <a href="restaurants.html" class="card link-card">
+                <h3>Restaurants</h3>
+                <p>Traditional Kurdish dishes and modern cafés.</p>
+                <span class="card-link">Open page →</span>
+            </a>
+            <a href="bazaar.html" class="card link-card">
+                <h3>Bazaars & Shopping</h3>
+                <p>Colorful markets with spices, clothes, and sweets.</p>
+                <span class="card-link">Open page →</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container about-grid">
+        <div>
+            <div class="section-header left">
+                <h2>Why Visit Zakho?</h2>
+                <p>A friendly city with a mix of culture, history, and nature.</p>
+            </div>
+            <p class="text-muted">Zakho has been an important crossing point for traders for many years. The famous Delal Bridge, the Khabur River, and the traditional bazaar make it a special place to visit with friends or family.</p>
+            <ul class="list">
+                <li>Easy day trip from Duhok.</li>
+                <li>Good food and tea houses everywhere.</li>
+                <li>Great photo spots near the river and bridge.</li>
+            </ul>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="stat-number" data-target="300">0</span>
+                <span class="stat-label">Sunny days per year</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number" data-target="20">0</span>
+                <span class="stat-label">Minutes from Duhok</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number" data-target="4">0</span>
+                <span class="stat-label">Main areas in this site</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number" data-target="100">0</span>
+                <span class="stat-label">Percent welcoming</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Quick Contact</h2>
+            <p>Imagine you are sending a message to a local guide in Zakho.</p>
+        </div>
+        <div class="contact-grid">
+            <form class="contact-form" id="homeContactForm">
+                <div class="form-group">
+                    <label for="home-name">Your Name</label>
+                    <input id="home-name" type="text" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="home-email">Your Email</label>
+                    <input id="home-email" type="email" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="home-message">Your Question</label>
+                    <textarea id="home-message" rows="4" required placeholder="Ask about sites, hotels, food..."></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn full-width">Send Message</button>
+                <p class="form-success" id="homeFormSuccess"></p>
+            </form>
+            <div class="contact-info">
+                <h3>Travel Tip For Today</h3>
+                <p id="dynamicTipHome" class="text-muted"></p>
+                <h3>Best Time To Visit</h3>
+                <p class="text-muted">Spring and autumn are usually the most comfortable, with warm days and cool evenings that are perfect for walking around the city and the river.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div>
+            <a href="index.html" class="logo footer-logo">Visit <span>Zakho</span></a>
+            <p class="text-muted small-text">Student project website that helps visitors discover Zakho.</p>
+        </div>
+        <div class="footer-links">
+            <a href="tourist-sites.html">Tourist Sites</a>
+            <a href="hotels.html">Hotels</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="bazaar.html">Bazaar</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 Visit Zakho</span>
+        <span>Web Development 1 Project</span>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

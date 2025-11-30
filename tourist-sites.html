@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visit Zakho - Tourist Sites</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">Visit <span>Zakho</span></a>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tourist-sites.html" class="active">Tourist Sites</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="bazaar.html">Bazaar</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Tourist Sites In Zakho</h1>
+        <p class="text-muted">Explore bridges, rivers, parks, and viewpoints around the city.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="filter-row">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="history">History</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="family">Family</button>
+        </div>
+
+        <div class="grid three-col cards-grid" id="siteList">
+            <article class="card site-card" data-category="history family">
+                <div class="site-image-wrapper">
+                    <img src="images/Delal Bridge.jpg" alt="Delal Bridge in Zakho" class="site-image">
+                </div>
+                <div class="card-content">
+                    <h3>Delal Bridge</h3>
+                    <p class="text-muted">The most famous symbol of Zakho, an ancient stone bridge crossing the Khabur River.</p>
+                    <p class="small-text">Best time: late afternoon for photos and sunset view.</p>
+                </div>
+            </article>
+
+            <article class="card site-card" data-category="nature family">
+                <div class="site-image-wrapper">
+                    <img src="images/Khabur River Walk.jpg" alt="Khabur River in Zakho" class="site-image">
+                </div>
+                <div class="card-content">
+                    <h3>Khabur River Walk</h3>
+                    <p class="text-muted">Walk along the riverside, sit on the benches, and enjoy the fresh air and sound of water.</p>
+                    <p class="small-text">Perfect for relaxed walks and family time.</p>
+                </div>
+            </article>
+
+            <article class="card site-card" data-category="nature">
+                <div class="site-image-wrapper">
+                    <img src="images/Nearby Hills And Valleys.jpeg" alt="Green hills near Zakho" class="site-image">
+                </div>
+                <div class="card-content">
+                    <h3>Nearby Hills And Valleys</h3>
+                    <p class="text-muted">Short drives from the city lead to green hills where you can picnic and take wide landscape photos.</p>
+                    <p class="small-text">Check weather and road conditions before you go.</p>
+                </div>
+            </article>
+
+            <article class="card site-card" data-category="history">
+                <div class="site-image-wrapper">
+                    <img src="images/Old Streets Around Bazaar.jpeg" alt="Old streets of Zakho" class="site-image">
+                </div>
+                <div class="card-content">
+                    <h3>Old Streets Around Bazaar</h3>
+                    <p class="text-muted">Small alleys, traditional houses, and old shops that show the character of the city.</p>
+                    <p class="small-text">Look for traditional doors and balconies.</p>
+                </div>
+            </article>
+
+            <article class="card site-card" data-category="family nature">
+                <div class="site-image-wrapper">
+                    <img src="images/City Parks.jpg" alt="Public park in Zakho" class="site-image">
+                </div>
+                <div class="card-content">
+                    <h3>City Parks</h3>
+                    <p class="text-muted">Public parks where children can play and families can relax with snacks and tea.</p>
+                    <p class="small-text">Usually busiest in the evening.</p>
+                </div>
+            </article>
+
+            <article class="card site-card" data-category="history">
+                <div class="site-image-wrapper">
+                    <img src="images/Historic Mosques And Churches.jpg" alt="Historic building in Zakho" class="site-image">
+                </div>
+                <div class="card-content">
+                    <h3>Historic Mosques And Churches</h3>
+                    <p class="text-muted">Religious buildings that show the long history and diversity of Zakho.</p>
+                    <p class="small-text">Please dress respectfully and follow local customs.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div>
+            <a href="index.html" class="logo footer-logo">Visit <span>Zakho</span></a>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="hotels.html">Hotels</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="bazaar.html">Bazaar</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 Visit Zakho</span>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

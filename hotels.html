@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visit Zakho - Hotels</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">Visit <span>Zakho</span></a>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tourist-sites.html">Tourist Sites</a></li>
+                <li><a href="hotels.html" class="active">Hotels</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="bazaar.html">Bazaar</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Hotels In Zakho</h1>
+        <p class="text-muted">Find a place to stay that matches your style and budget.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="filter-row">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="budget">Budget</button>
+            <button class="filter-btn" data-filter="mid">Mid-range</button>
+            <button class="filter-btn" data-filter="luxury">Luxury</button>
+        </div>
+
+        <div class="grid three-col cards-grid">
+            <article class="card hotel-card" data-category="mid">
+                <div class="hotel-image-wrapper">
+                    <img src="images/hotel-motel-parka-zambilfrosh.jpg" alt="Hotel near river in Zakho" class="hotel-image">
+                </div>
+                <div class="card-content">
+                    <h3>Riverside Hotel</h3>
+                    <p class="text-muted">Comfortable rooms with a short walk to the Khabur River and Delal Bridge.</p>
+                    <p class="small-text">Popular for families and small groups.</p>
+                </div>
+            </article>
+
+            <article class="card hotel-card" data-category="budget">
+                <div class="hotel-image-wrapper">
+                    <img src="images/City Guesthouse.jpeg" alt="Guesthouse in Zakho" class="hotel-image">
+                </div>
+                <div class="card-content">
+                    <h3>City Guesthouse</h3>
+                    <p class="text-muted">Simple and clean rooms close to the bazaar with friendly local staff.</p>
+                    <p class="small-text">Good option for students and backpackers.</p>
+                </div>
+            </article>
+
+            <article class="card hotel-card" data-category="luxury">
+                <div class="hotel-image-wrapper">
+                    <img src="images/Grand Zakho Hotel.jpeg" alt="Modern hotel building" class="hotel-image">
+                </div>
+                <div class="card-content">
+                    <h3>Grand Zakho Hotel</h3>
+                    <p class="text-muted">Spacious rooms, restaurant, and meeting spaces for business visitors.</p>
+                    <p class="small-text">Ask about airport or city transfers.</p>
+                </div>
+            </article>
+
+            <article class="card hotel-card" data-category="mid">
+                <div class="hotel-image-wrapper">
+                    <img src="images/Boutique Stay.jpeg" alt="Boutique style hotel interior" class="hotel-image">
+                </div>
+                <div class="card-content">
+                    <h3>Boutique Stay</h3>
+                    <p class="text-muted">Small hotel with stylish décor and a cozy café in the lobby.</p>
+                    <p class="small-text">Good for couples and solo travellers.</p>
+                </div>
+            </article>
+
+            <article class="card hotel-card" data-category="budget">
+                <div class="hotel-image-wrapper">
+                    <img src="images/Roadside Inn.jpeg" alt="Roadside hotel in Zakho" class="hotel-image">
+                </div>
+                <div class="card-content">
+                    <h3>Roadside Inn</h3>
+                    <p class="text-muted">Located on the way into the city, convenient for drivers and tour buses.</p>
+                    <p class="small-text">Parking usually available.</p>
+                </div>
+            </article>
+
+            <article class="card hotel-card" data-category="luxury">
+                <div class="hotel-image-wrapper">
+                    <img src="images/Resort Near Zakho.jpeg" alt="Resort with pool near Zakho" class="hotel-image">
+                </div>
+                <div class="card-content">
+                    <h3>Resort Near Zakho</h3>
+                    <p class="text-muted">Resort-style stay outside the city with pool and green areas.</p>
+                    <p class="small-text">Nice choice for weekend trips.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Simple Booking Request</h2>
+            <p class="text-muted">This form is only for practice. Imagine sending it to a hotel.</p>
+        </div>
+        <form class="contact-form" id="hotelForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="hotel-name">Name</label>
+                    <input id="hotel-name" type="text" required>
+                </div>
+                <div class="form-group">
+                    <label for="hotel-email">Email</label>
+                    <input id="hotel-email" type="email" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="hotel-checkin">Check-in Date</label>
+                    <input id="hotel-checkin" type="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="hotel-nights">Nights</label>
+                    <input id="hotel-nights" type="number" min="1" value="1" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="hotel-message">Extra Notes</label>
+                <textarea id="hotel-message" rows="3" placeholder="Room type, number of people, special requests..."></textarea>
+            </div>
+            <button type="submit" class="btn primary-btn full-width">Send Request</button>
+            <p class="form-success" id="hotelFormSuccess"></p>
+        </form>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div>
+            <a href="index.html" class="logo footer-logo">Visit <span>Zakho</span></a>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tourist-sites.html">Tourist Sites</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="bazaar.html">Bazaar</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 Visit Zakho</span>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
